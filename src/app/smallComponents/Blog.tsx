@@ -4,7 +4,7 @@ import { useState } from "react";
 import { latestBlog } from "../../../assets/images";
 import BlurFade from "../components/magicui/BlurFade";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowRight, ChevronLeft, ChevronRight, Calendar, User } from "lucide-react";
+import { ChevronLeft, ChevronRight, Calendar, User } from "lucide-react";
 
 const blogs = [
   { id: 1, category: "Students", title: "Highlighting Strategies For Student Success", author: "EduEcho", date: "January 1, 2025" },
@@ -44,9 +44,6 @@ export default function Blog() {
                     <span className="flex items-center gap-1"><Calendar className="w-3 h-3" />{blog.date}</span>
                   </div>
                   <h3 className="font-bold text-gray-800 text-lg leading-7">{blog.title}</h3>
-                  <button className="group/btn flex items-center gap-2 text-orange-500 text-sm font-bold hover:gap-3 transition-all duration-300">
-                    READ MORE <ArrowRight className="w-4 h-4" />
-                  </button>
                 </div>
               </motion.div>
             </BlurFade>
@@ -65,7 +62,6 @@ export default function Blog() {
                     <span>👤 {blogs[active].author}</span>
                   </div>
                   <h3 className="font-bold text-gray-800 text-base leading-6">{blogs[active].title}</h3>
-                  <button className="text-orange-500 text-sm font-bold flex items-center gap-1">READ MORE <ArrowRight className="w-3 h-3" /></button>
                 </div>
               </div>
             </motion.div>

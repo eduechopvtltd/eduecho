@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { bgImage1 } from "../../../assets/images";
 import BlurFade from "../components/magicui/BlurFade";
 import ShimmerButton from "../components/magicui/ShimmerButton";
@@ -47,16 +48,21 @@ const KnowMore = () => {
           </BlurFade>
 
           <BlurFade delay={0.8}>
-            <div className="flex flex-wrap gap-4">
-              <ShimmerButton className="px-10 py-4 shadow-2xl">
-                <span className="flex items-center gap-2 text-white font-bold">
-                  Get Started Now <ArrowRight className="w-5 h-5" />
-                </span>
-              </ShimmerButton>
-              
-              <button className="px-8 py-4 rounded-full border border-white/20 text-white font-bold hover:bg-white/10 transition-all backdrop-blur-sm">
+            <div className="flex flex-wrap gap-4 items-center">
+              <Link href="/contactUsPage">
+                <ShimmerButton className="px-10 py-4 shadow-2xl">
+                  <span className="flex items-center gap-2 text-white font-bold">
+                    Get Started Now <ArrowRight className="w-5 h-5" />
+                  </span>
+                </ShimmerButton>
+              </Link>
+
+              <Link
+                href="/#our-services"
+                className="px-8 py-4 rounded-full border border-white/20 text-white font-bold hover:bg-white/10 transition-all backdrop-blur-sm"
+              >
                 View All Programs
-              </button>
+              </Link>
             </div>
           </BlurFade>
         </div>

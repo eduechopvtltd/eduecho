@@ -75,14 +75,17 @@ const Footer = () => {
               <span className="absolute -bottom-2 left-0 w-12 h-1 bg-orange-500 rounded-full" />
             </h4>
             <ul className="space-y-4">
-              {["About Us", "Our Services", "Testimonials", "Latest Blog", "Contact Us"].map((item) => (
-                <li key={item}>
+              {[
+                { label: "About Us", href: "/aboutUsPage" },
+                { label: "Contact Us", href: "/contactUsPage" },
+              ].map((item) => (
+                <li key={item.label}>
                   <Link
-                    href={`/${item.toLowerCase().replace(" ", "")}`}
+                    href={item.href}
                     className="group flex items-center gap-3 hover:text-white transition-colors duration-300"
                   >
                     <ArrowRight className="w-4 h-4 text-orange-500 transition-transform group-hover:translate-x-1" />
-                    <span>{item}</span>
+                    <span>{item.label}</span>
                   </Link>
                 </li>
               ))}

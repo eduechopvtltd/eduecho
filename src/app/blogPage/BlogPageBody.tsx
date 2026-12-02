@@ -61,10 +61,6 @@ export default function BlogPageBody() {
                   In order to write the perfect blog post, you need to break your
                   content up into paragraphs...
                 </p>
-
-                <button className="text-orange-500 font-bold w-fit">
-                  READ MORE
-                </button>
               </div>
             </div>
           ))}
