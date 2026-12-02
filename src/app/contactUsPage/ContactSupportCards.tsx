@@ -52,9 +52,6 @@ export default function ContactSupportCards() {
               <p>
                 <span className="font-bold">Mumbai:</span> Office No. 230, 2nd floor, Sudama Space, Shree Ram Nagar Complex, Vartak Road Near Flyover, Virar West 401303
               </p>
-              <p>
-                <span className="font-bold">Guwahati:</span> 1st floor, House No 112, Beltola, Tripura Road, Jayanagar, Opp Zudio Showroom, Guwahati- 781022
-              </p>
             </div>
           </div>
 
